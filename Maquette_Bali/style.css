@@ -1,0 +1,185 @@
+
+.container {
+	width: 70%;
+	margin: 0 auto;
+}
+
+.div {
+    padding-bottom: 10em;
+    background-image: url(images/div1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+header > *{
+    width: 50%;
+}
+
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#toto a:hover {
+    background-color: rgba(182, 174, 174, 0.3);
+    color: rgb(5, 40, 23);
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a:hover {
+    color: rgb(5, 40, 23);
+    border-radius: 3em;
+    padding: 0.2em;
+    box-shadow: 0px 1px 3px 2px aliceblue;
+}
+
+#toto {
+    margin-top: 15em;
+}
+
+#toto article {
+    width: 40%;
+}
+
+#toto a {
+    margin-top: 2em;
+    display: inline-block;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 4em;
+    color: aliceblue;
+    padding: 1em 2em;
+    box-shadow: 2px 2px 8px 0px rgba(234, 239, 244, 0.4);
+    font-weight: bold;
+}
+
+.div1 {
+    background-color: rgb(166, 163, 163);
+    margin-top: -20px;
+}
+
+#toto1 {
+	display: flex;
+    justify-content: space-around;
+    text-align: center; 
+	flex-wrap: wrap;
+    color: rgb(5, 40, 23);
+}
+#toto1 > * {
+	flex: 1;
+}
+
+#toto1 a {
+    margin-top: 1em;
+    display: inline-block;
+    text-decoration: none;
+    border: 2px solid rgb(5, 40, 23);
+    border-radius: 4em;
+    color: rgb(5, 40, 23);
+    padding: 1em 3em;
+}
+
+#toto1 a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 2px 2px 8px 2px rgba(252, 254, 255, 0.4);
+    color: rgb(255, 255, 255);
+}
+
+#toto1 h2{
+    flex-basis: 100%;
+    padding: 2em 0;
+    font-size: 3em;
+}
+
+#toto1 img {
+    width: 100%;
+    height: 55%;
+}
+
+#toto1 article + article {
+    margin-left: 2%;
+}
+
+.div2 {
+    background-color: rgb(223, 214, 214);
+}
+
+#toto2 {
+    display: flex;
+}
+
+#toto2 h2{
+    font-size: 3em;
+}
+
+#toto2 article{
+    margin: auto 0;
+    color: rgb(5, 40, 23);
+    width: 50%;
+    padding-left: 5em;
+}
+
+
+#toto2 a {
+    margin-top: 3em;
+    display: inline-block;
+    text-decoration: none;
+    border: 2px solid rgb(5, 40, 23);
+    border-radius: 4em;
+    color: rgb(5, 40, 23);
+    padding: 1em 3em;
+}
+
+#toto2 a:hover {
+    background-color: rgba(173, 168, 168, 0.2);
+    box-shadow: 2px 2px 8px 2px rgba(136, 137, 137, 0.4);
+    color: rgb(255, 255, 255);
+}
+
+#toto2 img {
+    width: 50%;
+}
+
+.div3 {
+    background-color: rgb(6, 45, 25);
+}
+
+#toto3 {
+    color: aliceblue;
+    display: flex;
+}
+
+#toto3 h2{
+    width: 50%;
+    font-size: 2.4em;
+}
+
+#toto3 article{
+    margin: auto 0;
+    width: 50%;
+    padding-right: 5em;
+}
+
+#toto3 img {
+    width: 59.5%;
+    height: 30em;
+}
+
+body {
+    font-size: 14px;
+    color: aliceblue;
+    margin: 0;
+}

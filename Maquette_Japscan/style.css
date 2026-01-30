@@ -1,0 +1,205 @@
+#first {
+    width: 200px;
+    margin-left: 120px;
+    float: left;
+}
+
+div#first_div div {
+    float: right;
+    margin-right: 20px;
+}
+
+div#first_div p {
+    line-height: 1.5;
+}
+
+body {
+    background-color : rgba(40, 38, 38, 0.932);
+    color: rgb(255, 255, 255);
+}
+
+#first_div {
+    padding-top: 60px;
+    box-sizing: border-box;
+    padding-bottom: 40px;
+}
+
+.clear {
+    clear: both;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+
+#art_1{
+    width: 25%;
+    float: left;
+    text-align: center;  
+    box-sizing: border-box;
+    padding-right: 30px;
+}
+
+.div_art_2 {
+    text-align: center;  
+    width: 30%;
+    float: left;
+}
+
+#art_2, #art_3{
+    box-shadow: 5px 5px 6px 0px rgba(0, 0, 0, 0.35);
+    text-align: center;  
+    box-sizing: border-box;
+    border-radius: 35px;
+    padding: 25px 70px;
+    padding-top: 100px;
+    background-size: cover;
+    background-position: center;
+}
+
+#art_2{
+    background-image: url("images/naruto1.jpg");
+}
+
+#art_3{
+    padding-top: 90px;
+    margin-top: 20px;
+    background-image: url("images/demon.jpg");  
+}
+
+
+.other_art{
+    text-align: center;
+    float: right;
+    width: 25%;
+    box-sizing: border-box;
+    padding-right: 30px;
+}
+
+.div_other_art2 {
+    float: right;
+    margin-left: 35px;
+    width: 30%;
+    text-align: center;
+}
+
+.other_art2 {
+    background-image: url("images/piece.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+.other_art20 {
+    background-image: url("images/clover1.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.other_art3 {
+    background-image: url("images/fond4.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.other_art30 {
+    background-image: url("images/batman.avif");
+    background-size: cover;
+    background-position: center;
+}
+
+section div article h2 {
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(40, 28, 1);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 1px 1px rgba(218, 136, 13, 0.747);
+}
+
+.other_art2, 
+.other_art20, 
+.other_art3,  
+.other_art30 {
+    
+    box-shadow: 5px 5px 6px 0px rgba(0, 0, 0, 0.35);
+    border-radius: 35px;
+    background-color: rgb(255, 0, 166);
+    text-align: center;  
+    box-sizing: border-box;
+    padding: 25px 70px;
+    padding-top: 100px;
+}
+
+.other_art3,  
+.other_art30{
+    margin-top: 20px;
+}
+
+
+.fa-eye,
+.fa-sliders,
+.fa-download,
+.fa-bookmark {
+    font-size: 60px;
+}
+
+#second {
+    background-image: url("images/img6.png");
+    background-position: center;
+    background-size: cover;
+    box-shadow: 27px 27px 10px 7px rgba(0, 0, 0, 0.15);
+    margin: 70px 9% 30px 9%;
+    border-radius: 35px;
+    padding: 45px 35px;
+    padding-right: 5px;
+    font-size: 10px;
+}
+
+#three {
+    background-image: url(images/marron1.jpg);
+    margin-top: 50px;
+    font-size: 8px;
+    padding: 45px 80px;
+    font-weight: bold;
+    color: rgb(236, 109, 31);
+    box-shadow: 3px 15px 10px rgba(0, 0, 0, 0.65);
+
+}
+
+#link {
+    margin-top: 40px;
+}
+
+
+a {
+    background-color: #72460bd8;
+    border-radius: 25px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-style: italic;
+    padding: 15px 40px;
+    box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.65);
+}
+
+a:hover {
+    color: white;
+    font-weight: none;
+    text-shadow: 1px 1px rgba(218, 136, 13, 0.747);
+    opacity: 0.7;
+}
+
+#great_bloc {
+    background-color: rgba(1, 1, 1, 0.952);
+    box-shadow: 0px 1px 5px 7px rgba(0, 0, 0, 0.445);
+    margin: 10px 15% 10px 15%;
+    padding-bottom: 200px;
+    background-image: url("images/img4.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
